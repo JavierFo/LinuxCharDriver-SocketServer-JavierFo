@@ -1,8 +1,5 @@
 # Linux Char Driver + Socket Server (Buildroot, ARM64 on QEMU)
 
-This repository contains assignment starter code for buildroot based assignments for the course Advanced Embedded Software Design, ECEN 5713.
-It also contains instructions related to modifying the buildroot project to use with supported hardware platforms.  See [this wiki page](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Supported-Hardware) for details.
-
 ### A. Overview:
 A custom Linux character driver (aesdchar) and a multithreaded TCP server (aesdsocket), cross-compiled with Buildroot into one bootable ARM64 image that runs on QEMU. Clients send newline-terminated lines to port 9000; the server stores each line in the driver's 10-entry circular buffer and sends the stored data back.
 
